@@ -6,6 +6,13 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [FiveLetterWords](https://www.fiveletterwords.io/play)
+- [Daily Five](https://www.fiveletterwords.io/daily) a free daily five-letter word puzzle, the same word for everyone each day, six guesses.
+- [Lagdle](https://www.fiveletterwords.io/lagdle) a daily five-letter word game where each clue arrives one turn late, plus unlimited Practice rounds.
+- [Echoes](https://www.fiveletterwords.io/echoes) a daily sound ladder: walk from the start word to the target by changing one sound per move, so spelling does not have to match.
+- [Bonds](https://www.fiveletterwords.io/bonds) a daily five-letter word puzzle: find the right letters, then connect the adjacent pairs that hold the answer together.
+- [How Sure?](https://www.fiveletterwords.io/how-sure) a daily confidence game: make five real-world comparisons, say how sure you are, and see how much your confidence adds above a 50% baseline.
+
 # [Movie Chat](https://moviechat.es)
 - [Movie Chat](https://moviechat.es) a daily movie guessing game: one secret film a day, the same for everyone. You start with only the decade and ask an AI up to 10 yes/no questions ("Is it animated?", "Is Tom Hanks in it?"), with a hint after five, then get three guesses. Spoiler-free sharing, optional streaks and a friends leaderboard. English and Spanish. Free, no ads, no sign-up needed. Published on December 9, 2026
 
